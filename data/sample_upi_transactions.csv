@@ -1,0 +1,578 @@
+date,merchant,category,amount_inr,payment_mode,balance_after_txn
+2026-05-26,Amazon,Shopping,1190.0,Debit Card,31610.0
+2026-05-26,Local Chai/Kirana,Food,90.0,UPI,31520.0
+2026-05-26,Uber,Travel,120.0,UPI,31400.0
+2026-05-26,Zomato,Food,510.0,Debit Card,30890.0
+2026-05-27,Blinkit,Shopping,240.0,UPI,30650.0
+2026-05-27,Jio,Utilities,220.0,UPI,30430.0
+2026-05-27,Ola,Travel,220.0,UPI,30210.0
+2026-05-28,Blinkit,Shopping,310.0,UPI,29900.0
+2026-05-28,Ola,Travel,280.0,UPI,29620.0
+2026-05-29,Amazon,Shopping,300.0,Debit Card,29320.0
+2026-05-29,Local Chai/Kirana,Food,140.0,UPI,29180.0
+2026-05-29,Ola,Travel,260.0,UPI,28920.0
+2026-05-29,Zomato,Food,510.0,UPI,28410.0
+2026-05-30,Local Chai/Kirana,Food,130.0,UPI,28280.0
+2026-05-30,Swiggy,Food,180.0,Debit Card,28100.0
+2026-05-30,Zomato,Food,230.0,UPI,27870.0
+2026-05-31,Amazon,Shopping,1250.0,UPI,26620.0
+2026-05-31,Swiggy,Food,240.0,Debit Card,26380.0
+2026-05-31,Uber,Travel,200.0,UPI,26180.0
+2026-06-01,Local Chai/Kirana,Food,150.0,UPI,54830.0
+2026-06-01,Local Chai/Kirana,Food,130.0,UPI,54700.0
+2026-06-01,Local Chai/Kirana,Food,130.0,UPI,54570.0
+2026-06-02,Blinkit,Shopping,420.0,UPI,54150.0
+2026-06-02,Cult.fit Gym,Subscriptions,1500.0,Auto-Pay,52650.0
+2026-06-02,Local Chai/Kirana,Food,140.0,UPI,52510.0
+2026-06-02,Local Chai/Kirana,Food,120.0,UPI,52390.0
+2026-06-02,Zomato,Food,400.0,Debit Card,51990.0
+2026-06-03,Blinkit,Shopping,350.0,UPI,51640.0
+2026-06-03,Local Chai/Kirana,Food,85.0,UPI,51555.0
+2026-06-03,Swiggy,Food,210.0,UPI,51345.0
+2026-06-04,Local Chai/Kirana,Food,130.0,UPI,51215.0
+2026-06-04,Local Chai/Kirana,Food,110.0,UPI,51105.0
+2026-06-04,Netflix,Subscriptions,649.0,Auto-Pay,50456.0
+2026-06-04,Swiggy,Food,410.0,Debit Card,50046.0
+2026-06-04,Swiggy,Food,280.0,Debit Card,49766.0
+2026-06-05,Local Chai/Kirana,Food,95.0,UPI,49671.0
+2026-06-05,Local Chai/Kirana,Food,45.0,UPI,49626.0
+2026-06-05,Local Chai/Kirana,Food,100.0,UPI,49526.0
+2026-06-05,Uber,Travel,130.0,UPI,49396.0
+2026-06-06,Swiggy,Food,170.0,UPI,49226.0
+2026-06-06,Swiggy,Food,180.0,UPI,49046.0
+2026-06-06,Zomato,Food,380.0,Debit Card,48666.0
+2026-06-07,BookMyShow,Entertainment,350.0,UPI,48316.0
+2026-06-07,Ola,Travel,310.0,UPI,48006.0
+2026-06-07,Swiggy,Food,290.0,Debit Card,47716.0
+2026-06-07,Uber,Travel,300.0,UPI,47416.0
+2026-06-08,Blinkit,Shopping,520.0,UPI,46896.0
+2026-06-08,Local Chai/Kirana,Food,50.0,UPI,46846.0
+2026-06-08,Swiggy,Food,430.0,UPI,46416.0
+2026-06-09,Blinkit,Shopping,140.0,UPI,46276.0
+2026-06-09,Blinkit,Shopping,380.0,UPI,45896.0
+2026-06-09,Blinkit,Shopping,290.0,UPI,45606.0
+2026-06-09,Spotify,Subscriptions,119.0,Auto-Pay,45487.0
+2026-06-09,Zomato,Food,180.0,Debit Card,45307.0
+2026-06-10,Blinkit,Shopping,610.0,UPI,44697.0
+2026-06-10,Local Chai/Kirana,Food,45.0,UPI,44652.0
+2026-06-11,Blinkit,Shopping,380.0,UPI,44272.0
+2026-06-11,Local Chai/Kirana,Food,150.0,UPI,44122.0
+2026-06-11,Swiggy,Food,470.0,UPI,43652.0
+2026-06-12,Zomato,Food,500.0,UPI,43152.0
+2026-06-12,Zomato,Food,330.0,Debit Card,42822.0
+2026-06-13,Swiggy,Food,150.0,UPI,42672.0
+2026-06-13,Zomato,Food,480.0,Debit Card,42192.0
+2026-06-13,Zomato,Food,200.0,UPI,41992.0
+2026-06-14,Swiggy,Food,390.0,Debit Card,41602.0
+2026-06-14,Uber,Travel,280.0,UPI,41322.0
+2026-06-14,YouTube Premium,Subscriptions,149.0,Auto-Pay,41173.0
+2026-06-15,Jio,Utilities,200.0,UPI,40973.0
+2026-06-15,Local Chai/Kirana,Food,110.0,UPI,40863.0
+2026-06-15,Local Chai/Kirana,Food,150.0,UPI,40713.0
+2026-06-15,Local Chai/Kirana,Food,150.0,UPI,40563.0
+2026-06-16,BookMyShow,Entertainment,340.0,Debit Card,40223.0
+2026-06-16,Swiggy,Food,200.0,Debit Card,40023.0
+2026-06-16,Zomato,Food,170.0,UPI,39853.0
+2026-06-17,Amazon,Shopping,870.0,UPI,38983.0
+2026-06-17,Amazon,Shopping,1180.0,UPI,37803.0
+2026-06-17,Amazon,Shopping,700.0,Debit Card,37103.0
+2026-06-17,Uber,Travel,180.0,UPI,36923.0
+2026-06-18,Jio Fiber,Utilities,499.0,Auto-Pay,36424.0
+2026-06-18,Swiggy,Food,220.0,UPI,36204.0
+2026-06-18,Uber,Travel,360.0,UPI,35844.0
+2026-06-19,Amazon,Shopping,1420.0,UPI,34424.0
+2026-06-19,Blinkit,Shopping,530.0,UPI,33894.0
+2026-06-19,Local Chai/Kirana,Food,50.0,UPI,33844.0
+2026-06-19,Local Chai/Kirana,Food,70.0,UPI,33774.0
+2026-06-20,Local Chai/Kirana,Food,40.0,UPI,33734.0
+2026-06-20,Local Chai/Kirana,Food,130.0,UPI,33604.0
+2026-06-20,Local Chai/Kirana,Food,40.0,UPI,33564.0
+2026-06-21,Amazon,Shopping,7499.0,Debit Card,26065.0
+2026-06-21,Blinkit,Shopping,500.0,UPI,25565.0
+2026-06-21,Local Chai/Kirana,Food,140.0,UPI,25425.0
+2026-06-21,Uber,Travel,320.0,UPI,25105.0
+2026-06-22,Jio,Utilities,190.0,UPI,24915.0
+2026-06-22,Local Chai/Kirana,Food,85.0,UPI,24830.0
+2026-06-23,BookMyShow,Entertainment,230.0,Debit Card,24600.0
+2026-06-23,Swiggy,Food,360.0,Debit Card,24240.0
+2026-06-23,Uber,Travel,360.0,UPI,23880.0
+2026-06-24,Local Chai/Kirana,Food,170.0,UPI,23710.0
+2026-06-24,Zomato,Food,370.0,UPI,23340.0
+2026-06-25,Local Chai/Kirana,Food,55.0,UPI,23285.0
+2026-06-25,Local Chai/Kirana,Food,100.0,UPI,23185.0
+2026-06-25,Ola,Travel,290.0,UPI,22895.0
+2026-06-25,Zomato,Food,460.0,Debit Card,22435.0
+2026-06-26,Amazon,Shopping,700.0,Debit Card,21735.0
+2026-06-26,Blinkit,Shopping,470.0,UPI,21265.0
+2026-06-26,Zomato,Food,470.0,UPI,20795.0
+2026-06-27,Local Chai/Kirana,Food,30.0,UPI,20765.0
+2026-06-27,Swiggy,Food,420.0,Debit Card,20345.0
+2026-06-27,Uber,Travel,260.0,UPI,20085.0
+2026-06-28,Ola,Travel,110.0,UPI,19975.0
+2026-06-28,Swiggy,Food,450.0,UPI,19525.0
+2026-06-29,Local Chai/Kirana,Food,30.0,UPI,19495.0
+2026-06-29,Swiggy,Food,180.0,Debit Card,19315.0
+2026-06-30,Blinkit,Shopping,330.0,UPI,18985.0
+2026-06-30,Local Chai/Kirana,Food,130.0,UPI,18855.0
+2026-07-01,Amazon,Shopping,470.0,Debit Card,47185.0
+2026-07-01,Amazon,Shopping,550.0,UPI,46635.0
+2026-07-01,Zomato,Food,170.0,UPI,46465.0
+2026-07-02,Cult.fit Gym,Subscriptions,1500.0,Auto-Pay,44965.0
+2026-07-02,Local Chai/Kirana,Food,150.0,UPI,44815.0
+2026-07-02,Swiggy,Food,160.0,UPI,44655.0
+2026-07-02,Zomato,Food,340.0,Debit Card,44315.0
+2026-07-03,Amazon,Shopping,1190.0,Debit Card,43125.0
+2026-07-03,BookMyShow,Entertainment,280.0,Debit Card,42845.0
+2026-07-03,Jio,Utilities,270.0,UPI,42575.0
+2026-07-03,Local Chai/Kirana,Food,150.0,UPI,42425.0
+2026-07-04,Amazon,Shopping,570.0,Debit Card,41855.0
+2026-07-04,Netflix,Subscriptions,649.0,Auto-Pay,41206.0
+2026-07-04,Zomato,Food,290.0,Debit Card,40916.0
+2026-07-04,Zomato,Food,200.0,UPI,40716.0
+2026-07-05,Local Chai/Kirana,Food,70.0,UPI,40646.0
+2026-07-05,Swiggy,Food,270.0,UPI,40376.0
+2026-07-05,Swiggy,Food,370.0,UPI,40006.0
+2026-07-06,Jio,Utilities,280.0,UPI,39726.0
+2026-07-06,Swiggy,Food,410.0,Debit Card,39316.0
+2026-07-06,Zomato,Food,390.0,UPI,38926.0
+2026-07-06,Zomato,Food,380.0,Debit Card,38546.0
+2026-07-07,Local Chai/Kirana,Food,40.0,UPI,38506.0
+2026-07-07,Uber,Travel,340.0,UPI,38166.0
+2026-07-07,Uber,Travel,270.0,UPI,37896.0
+2026-07-08,Local Chai/Kirana,Food,40.0,UPI,37856.0
+2026-07-08,Uber,Travel,360.0,UPI,37496.0
+2026-07-09,Blinkit,Shopping,250.0,UPI,37246.0
+2026-07-09,Ola,Travel,330.0,UPI,36916.0
+2026-07-09,Ola,Travel,230.0,UPI,36686.0
+2026-07-09,Ola,Travel,100.0,UPI,36586.0
+2026-07-09,Spotify,Subscriptions,119.0,Auto-Pay,36467.0
+2026-07-10,Blinkit,Shopping,400.0,UPI,36067.0
+2026-07-10,Blinkit,Shopping,520.0,UPI,35547.0
+2026-07-10,Local Chai/Kirana,Food,95.0,UPI,35452.0
+2026-07-11,Blinkit,Shopping,470.0,UPI,34982.0
+2026-07-11,BookMyShow,Entertainment,410.0,UPI,34572.0
+2026-07-11,Local Chai/Kirana,Food,140.0,UPI,34432.0
+2026-07-11,Zomato,Food,190.0,Debit Card,34242.0
+2026-07-12,Amazon,Shopping,630.0,UPI,33612.0
+2026-07-12,Ola,Travel,120.0,UPI,33492.0
+2026-07-12,Swiggy,Food,230.0,Debit Card,33262.0
+2026-07-13,BookMyShow,Entertainment,400.0,UPI,32862.0
+2026-07-13,Zomato,Food,350.0,Debit Card,32512.0
+2026-07-14,BookMyShow,Entertainment,510.0,UPI,32002.0
+2026-07-14,Ola,Travel,270.0,UPI,31732.0
+2026-07-14,Swiggy,Food,430.0,UPI,31302.0
+2026-07-14,YouTube Premium,Subscriptions,149.0,Auto-Pay,31153.0
+2026-07-14,Zomato,Food,500.0,UPI,30653.0
+2026-07-15,Local Chai/Kirana,Food,65.0,UPI,30588.0
+2026-07-15,Uber,Travel,330.0,UPI,30258.0
+2026-07-15,Zomato,Food,320.0,UPI,29938.0
+2026-07-16,Jio,Utilities,280.0,UPI,29658.0
+2026-07-16,Ola,Travel,150.0,UPI,29508.0
+2026-07-16,Swiggy,Food,180.0,UPI,29328.0
+2026-07-17,Blinkit,Shopping,250.0,UPI,29078.0
+2026-07-17,BookMyShow,Entertainment,630.0,Debit Card,28448.0
+2026-07-17,Local Chai/Kirana,Food,35.0,UPI,28413.0
+2026-07-17,Uber,Travel,95.0,UPI,28318.0
+2026-07-18,Jio Fiber,Utilities,499.0,Auto-Pay,27819.0
+2026-07-18,Local Chai/Kirana,Food,130.0,UPI,27689.0
+2026-07-18,Ola,Travel,320.0,UPI,27369.0
+2026-07-19,Local Chai/Kirana,Food,120.0,UPI,27249.0
+2026-07-19,Local Chai/Kirana,Food,150.0,UPI,27099.0
+2026-07-20,Amazon,Shopping,1210.0,Debit Card,25889.0
+2026-07-20,Local Chai/Kirana,Food,140.0,UPI,25749.0
+2026-07-21,Amazon,Shopping,400.0,Debit Card,25349.0
+2026-07-21,Local Chai/Kirana,Food,100.0,UPI,25249.0
+2026-07-21,Local Chai/Kirana,Food,140.0,UPI,25109.0
+2026-07-22,Amazon,Shopping,480.0,UPI,24629.0
+2026-07-22,Local Chai/Kirana,Food,130.0,UPI,24499.0
+2026-07-22,Uber,Travel,370.0,UPI,24129.0
+2026-07-22,Zomato,Food,3250.0,UPI,20879.0
+2026-07-23,Blinkit,Shopping,500.0,UPI,20379.0
+2026-07-23,Local Chai/Kirana,Food,160.0,UPI,20219.0
+2026-07-23,Local Chai/Kirana,Food,50.0,UPI,20169.0
+2026-07-24,BookMyShow,Entertainment,580.0,UPI,19589.0
+2026-07-24,Local Chai/Kirana,Food,95.0,UPI,19494.0
+2026-07-25,Blinkit,Shopping,280.0,UPI,19214.0
+2026-07-25,BookMyShow,Entertainment,540.0,UPI,18674.0
+2026-07-25,Local Chai/Kirana,Food,110.0,UPI,18564.0
+2026-07-26,Local Chai/Kirana,Food,40.0,UPI,18524.0
+2026-07-26,Zomato,Food,200.0,Debit Card,18324.0
+2026-07-26,Zomato,Food,250.0,UPI,18074.0
+2026-07-26,Zomato,Food,310.0,UPI,17764.0
+2026-07-27,Blinkit,Shopping,240.0,UPI,17524.0
+2026-07-27,Zomato,Food,370.0,Debit Card,17154.0
+2026-07-27,Zomato,Food,160.0,UPI,16994.0
+2026-07-28,Blinkit,Shopping,470.0,UPI,16524.0
+2026-07-28,Local Chai/Kirana,Food,120.0,UPI,16404.0
+2026-07-28,Zomato,Food,360.0,Debit Card,16044.0
+2026-07-29,Blinkit,Shopping,310.0,UPI,15734.0
+2026-07-29,Ola,Travel,240.0,UPI,15494.0
+2026-07-29,Zomato,Food,340.0,Debit Card,15154.0
+2026-07-30,Amazon,Shopping,1210.0,UPI,13944.0
+2026-07-30,Jio,Utilities,270.0,UPI,13674.0
+2026-07-30,Zomato,Food,330.0,UPI,13344.0
+2026-07-30,Zomato,Food,190.0,UPI,13154.0
+2026-07-31,Local Chai/Kirana,Food,70.0,UPI,13084.0
+2026-07-31,Local Chai/Kirana,Food,160.0,UPI,12924.0
+2026-07-31,Swiggy,Food,390.0,UPI,12534.0
+2026-07-31,Swiggy,Food,140.0,UPI,12394.0
+2026-08-01,Blinkit,Shopping,630.0,UPI,40564.0
+2026-08-01,Local Chai/Kirana,Food,80.0,UPI,40484.0
+2026-08-01,Local Chai/Kirana,Food,180.0,UPI,40304.0
+2026-08-02,Cult.fit Gym,Subscriptions,1500.0,Auto-Pay,38804.0
+2026-08-02,Swiggy,Food,360.0,Debit Card,38444.0
+2026-08-02,Swiggy,Food,320.0,UPI,38124.0
+2026-08-02,Uber,Travel,90.0,UPI,38034.0
+2026-08-02,Uber,Travel,150.0,UPI,37884.0
+2026-08-03,Amazon,Shopping,920.0,UPI,36964.0
+2026-08-03,BookMyShow,Entertainment,610.0,Debit Card,36354.0
+2026-08-04,Netflix,Subscriptions,649.0,Auto-Pay,35705.0
+2026-08-04,Swiggy,Food,400.0,UPI,35305.0
+2026-08-04,Zomato,Food,180.0,Debit Card,35125.0
+2026-08-05,Jio,Utilities,190.0,UPI,34935.0
+2026-08-05,Local Chai/Kirana,Food,25.0,UPI,34910.0
+2026-08-05,Local Chai/Kirana,Food,55.0,UPI,34855.0
+2026-08-06,Blinkit,Shopping,250.0,UPI,34605.0
+2026-08-06,Local Chai/Kirana,Food,120.0,UPI,34485.0
+2026-08-06,Zomato,Food,460.0,UPI,34025.0
+2026-08-07,Local Chai/Kirana,Food,75.0,UPI,33950.0
+2026-08-07,Ola,Travel,220.0,UPI,33730.0
+2026-08-07,Uber,Travel,190.0,UPI,33540.0
+2026-08-08,Amazon,Shopping,660.0,Debit Card,32880.0
+2026-08-08,Ola,Travel,300.0,UPI,32580.0
+2026-08-08,Zomato,Food,490.0,UPI,32090.0
+2026-08-08,Zomato,Food,330.0,Debit Card,31760.0
+2026-08-09,Jio,Utilities,180.0,UPI,31580.0
+2026-08-09,Spotify,Subscriptions,119.0,Auto-Pay,31461.0
+2026-08-09,Swiggy,Food,350.0,Debit Card,31111.0
+2026-08-10,Jio,Utilities,240.0,UPI,30871.0
+2026-08-10,Local Chai/Kirana,Food,90.0,UPI,30781.0
+2026-08-10,Local Chai/Kirana,Food,70.0,UPI,30711.0
+2026-08-11,Swiggy,Food,360.0,Debit Card,30351.0
+2026-08-11,Uber,Travel,270.0,UPI,30081.0
+2026-08-12,Jio,Utilities,270.0,UPI,29811.0
+2026-08-12,Ola,Travel,330.0,UPI,29481.0
+2026-08-12,Uber,Travel,340.0,UPI,29141.0
+2026-08-13,Uber,Travel,250.0,UPI,28891.0
+2026-08-13,Zomato,Food,390.0,Debit Card,28501.0
+2026-08-14,BookMyShow,Entertainment,380.0,UPI,28121.0
+2026-08-14,Swiggy,Food,150.0,UPI,27971.0
+2026-08-14,Uber,Travel,310.0,UPI,27661.0
+2026-08-14,Uber,Travel,230.0,UPI,27431.0
+2026-08-14,YouTube Premium,Subscriptions,149.0,Auto-Pay,27282.0
+2026-08-15,BookMyShow,Entertainment,590.0,Debit Card,26692.0
+2026-08-15,Ola,Travel,85.0,UPI,26607.0
+2026-08-15,Zomato,Food,180.0,UPI,26427.0
+2026-08-15,Zomato,Food,490.0,UPI,25937.0
+2026-08-16,Local Chai/Kirana,Food,130.0,UPI,25807.0
+2026-08-16,Local Chai/Kirana,Food,140.0,UPI,25667.0
+2026-08-16,Uber,Travel,340.0,UPI,25327.0
+2026-08-17,Blinkit,Shopping,480.0,UPI,24847.0
+2026-08-17,Local Chai/Kirana,Food,20.0,UPI,24827.0
+2026-08-17,Local Chai/Kirana,Food,100.0,UPI,24727.0
+2026-08-17,Ola,Travel,300.0,UPI,24427.0
+2026-08-18,Amazon,Shopping,540.0,UPI,23887.0
+2026-08-18,Jio Fiber,Utilities,499.0,Auto-Pay,23388.0
+2026-08-18,Zomato,Food,400.0,Debit Card,22988.0
+2026-08-19,Amazon,Shopping,730.0,Debit Card,22258.0
+2026-08-19,Blinkit,Shopping,220.0,UPI,22038.0
+2026-08-19,Swiggy,Food,230.0,Debit Card,21808.0
+2026-08-20,Swiggy,Food,410.0,Debit Card,21398.0
+2026-08-20,Uber,Travel,380.0,UPI,21018.0
+2026-08-21,Blinkit,Shopping,330.0,UPI,20688.0
+2026-08-21,Local Chai/Kirana,Food,120.0,UPI,20568.0
+2026-08-21,Zomato,Food,520.0,Debit Card,20048.0
+2026-08-22,Local Chai/Kirana,Food,25.0,UPI,20023.0
+2026-08-22,Local Chai/Kirana,Food,75.0,UPI,19948.0
+2026-08-22,Swiggy,Food,290.0,Debit Card,19658.0
+2026-08-22,Zomato,Food,220.0,Debit Card,19438.0
+2026-08-23,Blinkit,Shopping,240.0,UPI,19198.0
+2026-08-23,BookMyShow,Entertainment,350.0,Debit Card,18848.0
+2026-08-23,Ola,Travel,310.0,UPI,18538.0
+2026-08-23,Uber,Travel,2480.0,UPI,16058.0
+2026-08-24,Jio,Utilities,240.0,UPI,15818.0
+2026-08-24,Uber,Travel,160.0,UPI,15658.0
+2026-08-24,Zomato,Food,390.0,UPI,15268.0
+2026-08-25,Amazon,Shopping,1200.0,UPI,14068.0
+2026-08-25,Local Chai/Kirana,Food,110.0,UPI,13958.0
+2026-08-25,Swiggy,Food,410.0,Debit Card,13548.0
+2026-08-26,BookMyShow,Entertainment,640.0,UPI,12908.0
+2026-08-26,Ola,Travel,120.0,UPI,12788.0
+2026-08-26,Uber,Travel,320.0,UPI,12468.0
+2026-08-27,Blinkit,Shopping,350.0,UPI,12118.0
+2026-08-27,BookMyShow,Entertainment,240.0,Debit Card,11878.0
+2026-08-27,Local Chai/Kirana,Food,100.0,UPI,11778.0
+2026-08-28,Local Chai/Kirana,Food,30.0,UPI,11748.0
+2026-08-28,Swiggy,Food,290.0,Debit Card,11458.0
+2026-08-29,Local Chai/Kirana,Food,130.0,UPI,11328.0
+2026-08-29,Local Chai/Kirana,Food,55.0,UPI,11273.0
+2026-08-29,Swiggy,Food,270.0,Debit Card,11003.0
+2026-08-30,Local Chai/Kirana,Food,100.0,UPI,10903.0
+2026-08-30,Swiggy,Food,180.0,UPI,10723.0
+2026-08-30,Zomato,Food,470.0,UPI,10253.0
+2026-08-31,Ola,Travel,140.0,UPI,10113.0
+2026-08-31,Swiggy,Food,430.0,UPI,9683.0
+2026-08-31,Zomato,Food,250.0,UPI,9433.0
+2026-09-01,Local Chai/Kirana,Food,30.0,UPI,38203.0
+2026-09-01,Swiggy,Food,300.0,UPI,37903.0
+2026-09-01,Uber,Travel,360.0,UPI,37543.0
+2026-09-02,Cult.fit Gym,Subscriptions,1500.0,Auto-Pay,36043.0
+2026-09-02,Jio,Utilities,170.0,UPI,35873.0
+2026-09-02,Local Chai/Kirana,Food,20.0,UPI,35853.0
+2026-09-02,Local Chai/Kirana,Food,50.0,UPI,35803.0
+2026-09-02,Local Chai/Kirana,Food,25.0,UPI,35778.0
+2026-09-03,Blinkit,Shopping,570.0,UPI,35208.0
+2026-09-03,Blinkit,Shopping,450.0,UPI,34758.0
+2026-09-03,Swiggy,Food,430.0,UPI,34328.0
+2026-09-04,Amazon,Shopping,1350.0,UPI,32978.0
+2026-09-04,Netflix,Subscriptions,649.0,Auto-Pay,32329.0
+2026-09-04,Ola,Travel,140.0,UPI,32189.0
+2026-09-05,Blinkit,Shopping,550.0,UPI,31639.0
+2026-09-05,BookMyShow,Entertainment,370.0,Debit Card,31269.0
+2026-09-05,Swiggy,Food,340.0,Debit Card,30929.0
+2026-09-06,Swiggy,Food,260.0,UPI,30669.0
+2026-09-06,Zomato,Food,180.0,Debit Card,30489.0
+2026-09-07,Local Chai/Kirana,Food,130.0,UPI,30359.0
+2026-09-07,Uber,Travel,300.0,UPI,30059.0
+2026-09-08,Amazon,Shopping,420.0,Debit Card,29639.0
+2026-09-08,Blinkit,Shopping,210.0,UPI,29429.0
+2026-09-08,Local Chai/Kirana,Food,100.0,UPI,29329.0
+2026-09-09,Blinkit,Shopping,400.0,UPI,28929.0
+2026-09-09,BookMyShow,Entertainment,620.0,Debit Card,28309.0
+2026-09-09,Local Chai/Kirana,Food,40.0,UPI,28269.0
+2026-09-09,Local Chai/Kirana,Food,160.0,UPI,28109.0
+2026-09-09,Spotify,Subscriptions,119.0,Auto-Pay,27990.0
+2026-09-10,Blinkit,Shopping,130.0,UPI,27860.0
+2026-09-10,Local Chai/Kirana,Food,150.0,UPI,27710.0
+2026-09-10,Swiggy,Food,240.0,UPI,27470.0
+2026-09-11,Amazon,Shopping,910.0,Debit Card,26560.0
+2026-09-11,Local Chai/Kirana,Food,120.0,UPI,26440.0
+2026-09-11,Swiggy,Food,270.0,Debit Card,26170.0
+2026-09-12,Blinkit,Shopping,390.0,UPI,25780.0
+2026-09-12,BookMyShow,Entertainment,590.0,Debit Card,25190.0
+2026-09-12,Ola,Travel,80.0,UPI,25110.0
+2026-09-12,Zomato,Food,340.0,UPI,24770.0
+2026-09-13,Amazon,Shopping,1070.0,UPI,23700.0
+2026-09-13,Swiggy,Food,190.0,UPI,23510.0
+2026-09-14,Amazon,Shopping,500.0,Debit Card,23010.0
+2026-09-14,Local Chai/Kirana,Food,170.0,UPI,22840.0
+2026-09-14,YouTube Premium,Subscriptions,149.0,Auto-Pay,22691.0
+2026-09-15,Amazon,Shopping,1140.0,Debit Card,21551.0
+2026-09-15,Swiggy,Food,410.0,Debit Card,21141.0
+2026-09-15,Uber,Travel,240.0,UPI,20901.0
+2026-09-16,Amazon,Shopping,500.0,UPI,20401.0
+2026-09-16,Jio,Utilities,160.0,UPI,20241.0
+2026-09-16,Local Chai/Kirana,Food,150.0,UPI,20091.0
+2026-09-17,BookMyShow,Entertainment,550.0,Debit Card,19541.0
+2026-09-17,Swiggy,Food,440.0,Debit Card,19101.0
+2026-09-18,Blinkit,Shopping,440.0,UPI,18661.0
+2026-09-18,Blinkit,Shopping,620.0,UPI,18041.0
+2026-09-18,Jio Fiber,Utilities,499.0,Auto-Pay,17542.0
+2026-09-18,Zomato,Food,320.0,UPI,17222.0
+2026-09-19,Swiggy,Food,180.0,UPI,17042.0
+2026-09-19,Swiggy,Food,370.0,UPI,16672.0
+2026-09-20,BookMyShow,Entertainment,570.0,Debit Card,16102.0
+2026-09-20,Local Chai/Kirana,Food,50.0,UPI,16052.0
+2026-09-20,Swiggy,Food,230.0,Debit Card,15822.0
+2026-09-21,Zomato,Food,250.0,UPI,15572.0
+2026-09-21,Zomato,Food,330.0,UPI,15242.0
+2026-09-22,Blinkit,Shopping,280.0,UPI,14962.0
+2026-09-22,Local Chai/Kirana,Food,160.0,UPI,14802.0
+2026-09-22,Swiggy,Food,470.0,Debit Card,14332.0
+2026-09-22,Zomato,Food,430.0,UPI,13902.0
+2026-09-23,BookMyShow,Entertainment,470.0,UPI,13432.0
+2026-09-23,Local Chai/Kirana,Food,160.0,UPI,13272.0
+2026-09-23,Local Chai/Kirana,Food,120.0,UPI,13152.0
+2026-09-23,Swiggy,Food,320.0,UPI,12832.0
+2026-09-24,BookMyShow,Entertainment,4200.0,Debit Card,8632.0
+2026-09-24,Local Chai/Kirana,Food,140.0,UPI,8492.0
+2026-09-24,Swiggy,Food,430.0,UPI,8062.0
+2026-09-25,Ola,Travel,110.0,UPI,7952.0
+2026-09-25,Swiggy,Food,400.0,Debit Card,7552.0
+2026-09-25,Zomato,Food,230.0,Debit Card,7322.0
+2026-09-26,Amazon,Shopping,540.0,Debit Card,6782.0
+2026-09-26,Local Chai/Kirana,Food,85.0,UPI,6697.0
+2026-09-26,Local Chai/Kirana,Food,160.0,UPI,6537.0
+2026-09-26,Swiggy,Food,290.0,Debit Card,6247.0
+2026-09-27,Swiggy,Food,190.0,Debit Card,6057.0
+2026-09-27,Swiggy,Food,400.0,Debit Card,5657.0
+2026-09-27,Swiggy,Food,320.0,UPI,5337.0
+2026-09-27,Zomato,Food,500.0,UPI,4837.0
+2026-09-28,Local Chai/Kirana,Food,170.0,UPI,4667.0
+2026-09-28,Zomato,Food,200.0,UPI,4467.0
+2026-09-28,Zomato,Food,500.0,UPI,3967.0
+2026-09-29,Blinkit,Shopping,250.0,UPI,3717.0
+2026-09-29,Local Chai/Kirana,Food,25.0,UPI,3692.0
+2026-09-30,Jio,Utilities,240.0,UPI,3452.0
+2026-09-30,Swiggy,Food,300.0,UPI,3152.0
+2026-10-01,BookMyShow,Entertainment,290.0,Debit Card,31662.0
+2026-10-01,Local Chai/Kirana,Food,95.0,UPI,31567.0
+2026-10-01,Zomato,Food,450.0,Debit Card,31117.0
+2026-10-02,Cult.fit Gym,Subscriptions,1500.0,Auto-Pay,29617.0
+2026-10-02,Local Chai/Kirana,Food,150.0,UPI,29467.0
+2026-10-02,Ola,Travel,320.0,UPI,29147.0
+2026-10-02,Swiggy,Food,350.0,UPI,28797.0
+2026-10-02,Swiggy,Food,210.0,Debit Card,28587.0
+2026-10-03,Blinkit,Shopping,270.0,UPI,28317.0
+2026-10-03,BookMyShow,Entertainment,430.0,Debit Card,27887.0
+2026-10-03,Local Chai/Kirana,Food,30.0,UPI,27857.0
+2026-10-04,Blinkit,Shopping,610.0,UPI,27247.0
+2026-10-04,Netflix,Subscriptions,649.0,Auto-Pay,26598.0
+2026-10-04,Swiggy,Food,250.0,UPI,26348.0
+2026-10-05,Blinkit,Shopping,210.0,UPI,26138.0
+2026-10-05,Blinkit,Shopping,480.0,UPI,25658.0
+2026-10-05,Zomato,Food,500.0,Debit Card,25158.0
+2026-10-05,Zomato,Food,460.0,UPI,24698.0
+2026-10-06,Amazon,Shopping,890.0,Debit Card,23808.0
+2026-10-06,Zomato,Food,430.0,UPI,23378.0
+2026-10-07,BookMyShow,Entertainment,480.0,UPI,22898.0
+2026-10-07,Swiggy,Food,390.0,UPI,22508.0
+2026-10-07,Swiggy,Food,380.0,Debit Card,22128.0
+2026-10-08,Blinkit,Shopping,190.0,UPI,21938.0
+2026-10-08,Swiggy,Food,170.0,UPI,21768.0
+2026-10-08,Zomato,Food,310.0,Debit Card,21458.0
+2026-10-08,Zomato,Food,390.0,Debit Card,21068.0
+2026-10-09,Local Chai/Kirana,Food,140.0,UPI,20928.0
+2026-10-09,Local Chai/Kirana,Food,130.0,UPI,20798.0
+2026-10-09,Spotify,Subscriptions,119.0,Auto-Pay,20679.0
+2026-10-09,Swiggy,Food,430.0,Debit Card,20249.0
+2026-10-10,Local Chai/Kirana,Food,130.0,UPI,20119.0
+2026-10-10,Swiggy,Food,240.0,UPI,19879.0
+2026-10-11,Blinkit,Shopping,260.0,UPI,19619.0
+2026-10-11,BookMyShow,Entertainment,370.0,Debit Card,19249.0
+2026-10-11,Local Chai/Kirana,Food,120.0,UPI,19129.0
+2026-10-11,Uber,Travel,270.0,UPI,18859.0
+2026-10-12,Local Chai/Kirana,Food,120.0,UPI,18739.0
+2026-10-12,Uber,Travel,340.0,UPI,18399.0
+2026-10-12,Zomato,Food,310.0,Debit Card,18089.0
+2026-10-13,Amazon,Shopping,1010.0,Debit Card,17079.0
+2026-10-13,Blinkit,Shopping,600.0,UPI,16479.0
+2026-10-13,Swiggy,Food,220.0,UPI,16259.0
+2026-10-13,Zomato,Food,490.0,UPI,15769.0
+2026-10-14,Ola,Travel,140.0,UPI,15629.0
+2026-10-14,Ola,Travel,250.0,UPI,15379.0
+2026-10-14,Uber,Travel,220.0,UPI,15159.0
+2026-10-14,YouTube Premium,Subscriptions,149.0,Auto-Pay,15010.0
+2026-10-14,Zomato,Food,260.0,Debit Card,14750.0
+2026-10-15,Blinkit,Shopping,550.0,UPI,14200.0
+2026-10-15,Local Chai/Kirana,Food,20.0,UPI,14180.0
+2026-10-15,Zomato,Food,470.0,Debit Card,13710.0
+2026-10-16,Amazon,Shopping,390.0,UPI,13320.0
+2026-10-16,Local Chai/Kirana,Food,80.0,UPI,13240.0
+2026-10-16,Ola,Travel,280.0,UPI,12960.0
+2026-10-17,Blinkit,Shopping,540.0,UPI,12420.0
+2026-10-17,Local Chai/Kirana,Food,170.0,UPI,12250.0
+2026-10-17,Local Chai/Kirana,Food,180.0,UPI,12070.0
+2026-10-17,Zomato,Food,180.0,Debit Card,11890.0
+2026-10-18,Amazon,Shopping,1250.0,UPI,10640.0
+2026-10-18,Jio Fiber,Utilities,499.0,Auto-Pay,10141.0
+2026-10-18,Local Chai/Kirana,Food,90.0,UPI,10051.0
+2026-10-18,Uber,Travel,140.0,UPI,9911.0
+2026-10-19,Blinkit,Shopping,170.0,UPI,9741.0
+2026-10-19,Uber,Travel,240.0,UPI,9501.0
+2026-10-19,Zomato,Food,520.0,UPI,8981.0
+2026-10-20,BookMyShow,Entertainment,240.0,Debit Card,8741.0
+2026-10-20,Swiggy,Food,370.0,Debit Card,8371.0
+2026-10-20,Zomato,Food,440.0,UPI,7931.0
+2026-10-20,Zomato,Food,460.0,Debit Card,7471.0
+2026-10-21,Ola,Travel,110.0,UPI,7361.0
+2026-10-21,Swiggy,Food,310.0,Debit Card,7051.0
+2026-10-21,Uber,Travel,350.0,UPI,6701.0
+2026-10-22,Local Chai/Kirana,Food,30.0,UPI,6671.0
+2026-10-22,Local Chai/Kirana,Food,20.0,UPI,6651.0
+2026-10-22,Local Chai/Kirana,Food,25.0,UPI,6626.0
+2026-10-22,Zomato,Food,310.0,Debit Card,6316.0
+2026-10-23,Amazon,Shopping,6890.0,Debit Card,-574.0
+2026-10-23,Local Chai/Kirana,Food,150.0,UPI,-724.0
+2026-10-23,Local Chai/Kirana,Food,110.0,UPI,-834.0
+2026-10-23,Ola,Travel,300.0,UPI,-1134.0
+2026-10-24,Local Chai/Kirana,Food,140.0,UPI,-1274.0
+2026-10-24,Swiggy,Food,310.0,Debit Card,-1584.0
+2026-10-24,Swiggy,Food,300.0,UPI,-1884.0
+2026-10-24,Uber,Travel,310.0,UPI,-2194.0
+2026-10-25,Local Chai/Kirana,Food,40.0,UPI,-2234.0
+2026-10-25,Ola,Travel,100.0,UPI,-2334.0
+2026-10-26,Local Chai/Kirana,Food,85.0,UPI,-2419.0
+2026-10-26,Ola,Travel,340.0,UPI,-2759.0
+2026-10-27,Blinkit,Shopping,330.0,UPI,-3089.0
+2026-10-27,Zomato,Food,470.0,UPI,-3559.0
+2026-10-28,Amazon,Shopping,600.0,UPI,-4159.0
+2026-10-28,Blinkit,Shopping,560.0,UPI,-4719.0
+2026-10-28,Local Chai/Kirana,Food,110.0,UPI,-4829.0
+2026-10-28,Local Chai/Kirana,Food,110.0,UPI,-4939.0
+2026-10-29,Blinkit,Shopping,520.0,UPI,-5459.0
+2026-10-29,Local Chai/Kirana,Food,60.0,UPI,-5519.0
+2026-10-29,Local Chai/Kirana,Food,85.0,UPI,-5604.0
+2026-10-29,Zomato,Food,460.0,Debit Card,-6064.0
+2026-10-30,Swiggy,Food,250.0,UPI,-6314.0
+2026-10-30,Swiggy,Food,370.0,Debit Card,-6684.0
+2026-10-30,Zomato,Food,170.0,UPI,-6854.0
+2026-10-31,Amazon,Shopping,460.0,UPI,-7314.0
+2026-10-31,Blinkit,Shopping,590.0,UPI,-7904.0
+2026-11-01,BookMyShow,Entertainment,310.0,Debit Card,29690.0
+2026-11-01,Local Chai/Kirana,Food,130.0,UPI,29560.0
+2026-11-01,Zomato,Food,230.0,UPI,29330.0
+2026-11-02,Cult.fit Gym,Subscriptions,1500.0,Auto-Pay,27830.0
+2026-11-02,Local Chai/Kirana,Food,90.0,UPI,27740.0
+2026-11-02,Local Chai/Kirana,Food,50.0,UPI,27690.0
+2026-11-03,Amazon,Shopping,680.0,UPI,27010.0
+2026-11-03,Swiggy,Food,260.0,UPI,26750.0
+2026-11-04,Amazon,Shopping,380.0,UPI,26370.0
+2026-11-04,Blinkit,Shopping,610.0,UPI,25760.0
+2026-11-04,Local Chai/Kirana,Food,35.0,UPI,25725.0
+2026-11-04,Netflix,Subscriptions,649.0,Auto-Pay,25076.0
+2026-11-05,Amazon,Shopping,880.0,UPI,24196.0
+2026-11-05,Local Chai/Kirana,Food,150.0,UPI,24046.0
+2026-11-05,Ola,Travel,340.0,UPI,23706.0
+2026-11-06,Swiggy,Food,410.0,Debit Card,23296.0
+2026-11-06,Zomato,Food,500.0,UPI,22796.0
+2026-11-07,BookMyShow,Entertainment,450.0,UPI,22346.0
+2026-11-07,Zomato,Food,290.0,Debit Card,22056.0
+2026-11-08,Blinkit,Shopping,220.0,UPI,21836.0
+2026-11-08,Local Chai/Kirana,Food,35.0,UPI,21801.0
+2026-11-08,Swiggy,Food,430.0,UPI,21371.0
+2026-11-09,Blinkit,Shopping,290.0,UPI,21081.0
+2026-11-09,Spotify,Subscriptions,119.0,Auto-Pay,20962.0
+2026-11-09,Zomato,Food,490.0,Debit Card,20472.0
+2026-11-09,Zomato,Food,500.0,Debit Card,19972.0
+2026-11-10,Blinkit,Shopping,410.0,UPI,19562.0
+2026-11-10,Blinkit,Shopping,300.0,UPI,19262.0
+2026-11-10,Zomato,Food,270.0,UPI,18992.0
+2026-11-11,Local Chai/Kirana,Food,80.0,UPI,18912.0
+2026-11-11,Local Chai/Kirana,Food,55.0,UPI,18857.0
+2026-11-11,Uber,Travel,250.0,UPI,18607.0
+2026-11-12,Blinkit,Shopping,610.0,UPI,17997.0
+2026-11-12,Jio,Utilities,210.0,UPI,17787.0
+2026-11-12,Ola,Travel,330.0,UPI,17457.0
+2026-11-12,Swiggy,Food,370.0,Debit Card,17087.0
+2026-11-12,Swiggy,Food,2950.0,UPI,14137.0
+2026-11-13,Local Chai/Kirana,Food,110.0,UPI,14027.0
+2026-11-13,Local Chai/Kirana,Food,25.0,UPI,14002.0
+2026-11-13,Uber,Travel,300.0,UPI,13702.0
+2026-11-14,Local Chai/Kirana,Food,110.0,UPI,13592.0
+2026-11-14,Ola,Travel,150.0,UPI,13442.0
+2026-11-14,YouTube Premium,Subscriptions,149.0,Auto-Pay,13293.0
+2026-11-14,Zomato,Food,270.0,UPI,13023.0
+2026-11-14,Zomato,Food,480.0,Debit Card,12543.0
+2026-11-15,Ola,Travel,220.0,UPI,12323.0
+2026-11-15,Zomato,Food,510.0,UPI,11813.0
+2026-11-16,Amazon,Shopping,700.0,UPI,11113.0
+2026-11-16,Amazon,Shopping,930.0,UPI,10183.0
+2026-11-16,Blinkit,Shopping,380.0,UPI,9803.0
+2026-11-16,Local Chai/Kirana,Food,150.0,UPI,9653.0
+2026-11-17,Blinkit,Shopping,180.0,UPI,9473.0
+2026-11-17,Swiggy,Food,240.0,Debit Card,9233.0
+2026-11-17,Zomato,Food,440.0,UPI,8793.0
+2026-11-17,Zomato,Food,260.0,Debit Card,8533.0
+2026-11-18,Jio Fiber,Utilities,499.0,Auto-Pay,8034.0
+2026-11-18,Zomato,Food,410.0,Debit Card,7624.0
+2026-11-18,Zomato,Food,210.0,Debit Card,7414.0
+2026-11-19,Blinkit,Shopping,400.0,UPI,7014.0
+2026-11-19,Local Chai/Kirana,Food,55.0,UPI,6959.0
+2026-11-19,Zomato,Food,200.0,Debit Card,6759.0
+2026-11-20,Local Chai/Kirana,Food,150.0,UPI,6609.0
+2026-11-20,Swiggy,Food,460.0,UPI,6149.0
+2026-11-21,Amazon,Shopping,290.0,UPI,5859.0
+2026-11-21,Blinkit,Shopping,350.0,UPI,5509.0
+2026-11-21,Blinkit,Shopping,400.0,UPI,5109.0
+2026-11-21,Local Chai/Kirana,Food,90.0,UPI,5019.0
