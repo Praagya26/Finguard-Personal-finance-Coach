@@ -4,4 +4,8 @@ numpy
 scikit-learn
 plotly
 google-genai
+fastapi
+uvicorn[standard]
+python-multipart
+httpx
 pytest
